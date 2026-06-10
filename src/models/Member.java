@@ -1,12 +1,13 @@
 
-
 package models;
+
+
 /**
  * Represents a gym member.
  * Inherits from Person.
  * @author Salima
  */
-public class Member extends Person {
+public class Member extends Person  {
 
     private int memberId;
 
